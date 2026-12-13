@@ -10,7 +10,7 @@
 >
 > 欸，这代码怎么**能**跑啊？！
 
-晚安。下次一定把作息调回来。
+下次一定把作息调回来......
 
 <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons/icons/Unity-Dark.svg" alt="Unity" title="Unity" width="40" height="40"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons/icons/Blender-Dark.svg" alt="Blender" title="Blender" width="40" height="40"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons/icons/Python-Dark.svg" alt="Python" title="Python" width="40" height="40"> &nbsp; <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/codex-color.svg" alt="Codex" title="Codex" width="40" height="40"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons/icons/Photoshop.svg" alt="Photoshop" title="Photoshop" width="40" height="40"> &nbsp; <img src="https://upload.wikimedia.org/wikipedia/commons/9/90/DaVinci_Resolve_17_logo.svg" alt="DaVinci Resolve" title="DaVinci Resolve" width="40" height="40">
 
